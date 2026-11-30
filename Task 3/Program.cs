@@ -13,10 +13,10 @@
 
         // Part 2: Method overriding
         NepaliTeacher nepaliTeacher = new NepaliTeacher();
-        nepaliTeacher.Name = "Ram";
+        nepaliTeacher.Name = "Agraz";
 
         EnglishTeacher englishTeacher = new EnglishTeacher();
-        englishTeacher.Name = "John";
+        englishTeacher.Name = "Albert";
 
         Console.WriteLine("\nNepali Teacher:");
         Console.WriteLine("Name: " + nepaliTeacher.Name);
